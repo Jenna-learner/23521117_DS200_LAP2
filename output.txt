@@ -1,0 +1,64 @@
+--- BÀI 2 ---
+Từ xuất hiện > 500 lần: {'vừa': 763, 'qua': 656, 'dịch': 2287, 'vụ': 3808, 'khách': 5190, 'sạn': 4059, 'hotel': 684, 'đà': 1292, 'lạt': 1079, 'sáng': 847, 'đây': 1853, 'không': 3260, 'chưa': 575, 'lắm': 690, 'nhìn': 693, 'chung': 724, 'tốt': 2260, 'ăn': 1157, 'hợp': 1161, 'vị': 1644, 'nhân': 3208, 'viên': 3186, 'phục': 1567, 'tình': 1051, 'trang': 1015, 'thiết': 835, 'hài': 1366, 'tiện': 3277, 'nghi': 2256, 'đẹp': 1005, 'phòng': 6730, 'chất': 1368, 'lượng': 1205, 'cầu': 540, 'trí': 1754, 'gần': 603, 'cảm': 718, 'ổn': 880, 'để': 591, 'cả': 1628, 'sạch': 3028, 'điểm': 515, 'thuận': 787, 'ốc': 2381, 'rộng': 575, 'nghỉ': 1471, 'ngơi': 600, 'thoáng': 669, 'lịch': 635, 'thái': 618, 'độ': 625, 'nhiệt': 963, 'lòng': 1385, 'giá': 2325, 'thân': 642, 'thiện': 674, 'lý': 535, 'nhận': 602, 'mát': 599, 'cấp': 553, 'sự': 678, 'hàng': 639, 'cung': 511, 'đầy': 1856, 'đủ': 1973, 'tương': 640, 'vệ': 1536, 'sinh': 1555, 'gian': 638, 'thứ': 593, 'đều': 561, 'vui': 764, 'vẻ': 760, 'như': 1313, 'ok': 582, 'dụng': 511, 'thoải': 676, 'mái': 687, '1': 683, 'resort': 1346}
+
+Số bình luận theo Category:
+category
+HOTEL             3606
+ROOMS             2501
+SERVICE           2301
+ROOM_AMENITIES    1267
+LOCATION           957
+FOOD&DRINKS        696
+FACILITIES         442
+
+Số bình luận theo Aspect:
+aspect
+GENERAL            5583
+COMFORT            1373
+CLEANLINESS        1364
+QUALITY            1164
+DESIGN&FEATURES     939
+PRICES              745
+MISCELLANEOUS       335
+STYLE&OPTIONS       267
+
+--- BÀI 3 ---
+Khía cạnh tích cực nhất: GENERAL (4632 lượt)
+Khía cạnh tiêu cực nhất: GENERAL (513 lượt)
+
+--- BÀI 4 & 5 ---
+Phân loại: HOTEL
+  - 5 từ tích cực: khách, sạn, vụ, giá, lòng
+  - 5 từ tiêu cực: chưa, xuống, gọi, tệ, phụ
+  - 5 từ liên quan nhất: khách, sạn, giá, vụ, không
+
+Phân loại: SERVICE
+  - 5 từ tích cực: vụ, nhân, viên, khách, phục
+  - 5 từ tiêu cực: 2, báo, chưa, giường, dơ
+  - 5 từ liên quan nhất: nhân, vụ, viên, khách, phòng
+
+Phân loại: FOOD&DRINKS
+  - 5 từ tích cực: ngon, ăn, vị, hợp, vụ
+  - 5 từ tiêu cực: không, lắm, chưa, nhiên, tuy
+  - 5 từ liên quan nhất: ăn, sáng, món, ngon, không
+
+Phân loại: ROOM_AMENITIES
+  - 5 từ tích cực: phòng, đủ, đầy, tiện, nghi
+  - 5 từ tiêu cực: không, nước, cũ, lạnh, nhiên
+  - 5 từ liên quan nhất: phòng, tiện, nghi, đủ, đầy
+
+Phân loại: LOCATION
+  - 5 từ tích cực: vị, trí, tiện, khách, sạn
+  - 5 từ tiêu cực: xa, bất, tuy, cư, tối
+  - 5 từ liên quan nhất: trí, vị, tiện, khách, sạn
+
+Phân loại: ROOMS
+  - 5 từ tích cực: phòng, sạch, ốc, tiện, nghi
+  - 5 từ tiêu cực: âm, lắm, cũ, chưa, ồn
+  - 5 từ liên quan nhất: phòng, sạch, ốc, tiện, khách
+
+Phân loại: FACILITIES
+  - 5 từ tích cực: tiện, đủ, đầy, nghi, vụ
+  - 5 từ tiêu cực: không, tuy, cũ, bơi, nhiên
+  - 5 từ liên quan nhất: không, khách, tiện, phòng, sạn
+
